@@ -1,0 +1,5 @@
+{
+  "name": "Neomodeon Profile",
+  "description": "A gaming-themed user profile dashboard featuring stats, balance overview, and security settings.",
+  "requestFramePermissions": []
+}
